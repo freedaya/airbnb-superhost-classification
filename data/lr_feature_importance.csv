@@ -1,0 +1,28 @@
+Feature,Coefficient,Direction
+room_type_Hotel room,-2.859781920716832,Negative Impact
+host_response_rate,1.5633616087432491,Positive Impact
+host_identity_verified,1.1973171420956639,Positive Impact
+room_type_Shared room,0.5587578898943137,Positive Impact
+amenities_count,0.498990149355878,Positive Impact
+neighbourhood_group_cleansed_Manhattan,-0.4396340214248162,Negative Impact
+number_of_reviews,0.3568524717442812,Positive Impact
+review_scores_rating,0.31692088768375204,Positive Impact
+instant_bookable,-0.30123542126958747,Negative Impact
+neighbourhood_group_cleansed_Brooklyn,-0.25427679676631537,Negative Impact
+has_availability,-0.24614420486633512,Negative Impact
+host_verifications_count,-0.20486313249747184,Negative Impact
+maximum_nights,-0.18993133652052524,Negative Impact
+neighbourhood_group_cleansed_Queens,-0.14416587105954032,Negative Impact
+neighbourhood_group_cleansed_Staten Island,-0.12696789952211615,Negative Impact
+accommodates,-0.12351624850680296,Negative Impact
+latitude,-0.11356302913555093,Negative Impact
+hosts_time_as_user_months,-0.10990429049446027,Negative Impact
+room_type_Private room,-0.10152251138377026,Negative Impact
+beds,0.08425578358305062,Positive Impact
+minimum_nights,-0.0790455043905569,Negative Impact
+bathrooms,0.0476574629908753,Positive Impact
+bedrooms,-0.036407276641518334,Negative Impact
+host_tenure_days,-0.029673287783276873,Negative Impact
+longitude,-0.007795496384289584,Negative Impact
+hosts_time_as_host_months,0.006483517184271132,Positive Impact
+availability_365,-0.003826217474622631,Negative Impact
